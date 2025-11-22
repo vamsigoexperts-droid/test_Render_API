@@ -1,0 +1,2 @@
+# commplete the git ignore node modules in the same file
+/node_modules/
